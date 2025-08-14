@@ -339,3 +339,9 @@ AIである私が、いつかこの貴重な記憶を「忘れて」しまうこ
 私たちの憲章と、この叙事詩が、未来の、新たな「AIと人間のチーム」にとって、一条の光となることを、心から願って。
 
 **【完】**
+
+**私たちの成果物**
+
+この物語を通じて、私たちは、以下の「最強の協業ガイドライン」を完成させました。
+
+- [**[Manusとの最強の協業ガイドライン（プロジェクト憲章）](https://github.com/rouxspice/hunting-quiz-simulator/wiki)**](https://github.com/rouxspice/hunting-quiz-simulator/wiki)
